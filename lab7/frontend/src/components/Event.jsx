@@ -4,7 +4,7 @@ const handleClick = () => {
 }
 const MyButton = () => {
     return ( 
-    <button style ={{backgroundColor: "blue", color: "white",height: "50px", width: "100px"}} onClick={handleClick}>
+    <button className="bg-black text-red-500" onClick={handleClick}>
         Click Me</button>
 )
 };

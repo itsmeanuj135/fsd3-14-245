@@ -22,3 +22,9 @@ c. it should be treated as html tag ,
 d. it must be closed .
 
 App.jsx must have minimum code.
+
+
+## add tailwind to existing project
+1. open terminal and go to front end folder
+install by
+`npm install tailwindcss @tailwindcss/vite`
