@@ -3,6 +3,7 @@ import MyButton from "./components/MyButton";
 import { useState } from "react";
 import Clicker from "./components/Clicker";
 import Products from "./components/Products";
+import Products19 from "./components/Products19";
 export default function App() {
 const [counter, setCounter] = useState(10);
  
@@ -15,7 +16,8 @@ const [counter, setCounter] = useState(10);
         {/* <MyButton />
         <MyButton />
         <Clicker />  */}
-        <Products />
+        {/* <Products /> */}
+        <Products19 />
     </>
   );
 }
